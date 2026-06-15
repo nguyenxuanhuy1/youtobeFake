@@ -1,0 +1,14 @@
+{
+  "name": "mytube-stream-server",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Server nhỏ dùng yt-dlp để bóc & proxy luồng video YouTube cho app MyTube (không quảng cáo, không iframe).",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
